@@ -12,4 +12,4 @@ var l = document. getElementById("course-list");
 if(l) l.innerHTML = "";
 var q = new URLSearchParams(location.search).get("cat");
 for(var i =0; i <COURSES. length; i++){
-if(l && (!q || COURSES[i]. category == q)) l.innerHTML += "<a class='card' href='cours.html?id="+COURSES[i].id+"'><h3>"+COURSES[i].title+"</h3></a>";           
+if(l && (!q || COURSES[i]. category == q)) l.innerHTML += "<a class='card' href='cours.html?id="+COURSES[i].id+"'><h3>"+COURSES[i].title+"</h3></a>";}           
